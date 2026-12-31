@@ -6,6 +6,8 @@
 
 > **Not a medical device.** All patients and figures are made up. Do not use it for real patients.
 
+**[Live demo](https://nurseling.vercel.app)**
+
 ## Features
 
 - Vital signs, trends and NEWS2 scores with their breakdown
